@@ -1,0 +1,34 @@
+# Keil MDK build outputs and per-user settings
+**/Objects/
+**/Listings/
+**/DebugConfig/
+*.axf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.sct
+*.htm
+*.build_log.htm
+*.uvoptx
+*.uvguix.*
+
+# Qt Creator / CMake build outputs and per-user settings
+MotorMonitor/build*/
+MotorMonitor/.qtc_clangd/
+*.user
+*.user.*
+*.autosave
+
+# The original standalone motor experiment is kept locally as a reference.
+2_openloop_M1/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+.vscode/
